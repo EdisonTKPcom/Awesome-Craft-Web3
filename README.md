@@ -84,8 +84,8 @@ pie showData
 
 ## DEX and AMM protocol code
 
-- [Balancer v2](https://github.com/balancer/balancer-v2-monorepo) - Smart contracts and related packages for Balancer v2. Check sub-packages for any licence exceptions. ![Stars](https://img.shields.io/github/stars/balancer/balancer-v2-monorepo?style=flat-square&label=%E2%AD%90)
-- [Balancer v3](https://github.com/balancer/balancer-v3-monorepo) - Smart contracts and related packages for Balancer v3. Confirm package-level licence files before redistribution. ![Stars](https://img.shields.io/github/stars/balancer/balancer-v3-monorepo?style=flat-square&label=%E2%AD%90)
+- [Balancer v2](https://github.com/balancer/balancer-v2-monorepo) - Smart contracts and related packages for Balancer v2. Check sub-packages for any licence exceptions. Newly flagged: the GitHub repository is archived (checked 2026-11-30). ![Stars](https://img.shields.io/github/stars/balancer/balancer-v2-monorepo?style=flat-square&label=%E2%AD%90)
+- [Balancer v3](https://github.com/balancer/balancer-v3-monorepo) - Smart contracts and related packages for Balancer v3. Confirm package-level licence files before redistribution. Newly flagged: the GitHub repository is archived (checked 2026-11-30). ![Stars](https://img.shields.io/github/stars/balancer/balancer-v3-monorepo?style=flat-square&label=%E2%AD%90)
 - [Curve contracts](https://github.com/curvefi/curve-contract) - Historical Curve pool contract source. The repository licence states that, except where a specific file header says otherwise, the material is published for informational purposes only and no licence is granted. Do not treat this repository as freely forkable open-source protocol code. ![Stars](https://img.shields.io/github/stars/curvefi/curve-contract?style=flat-square&label=%E2%AD%90)
 - [Uniswap v2 core](https://github.com/Uniswap/v2-core) - Core smart contracts for the Uniswap v2 constant-product AMM. ![Stars](https://img.shields.io/github/stars/Uniswap/v2-core?style=flat-square&label=%E2%AD%90)
 - [Uniswap v3 core](https://github.com/Uniswap/v3-core) - Core contracts for the Uniswap v3 concentrated-liquidity AMM. Uniswap Labs states that v3 has converted to a GNU GPL after launching under BUSL 1.1. The repository LICENSE file may still show the original BUSL text; re-read the repo and Labs documentation before a commercial fork. ![Stars](https://img.shields.io/github/stars/Uniswap/v3-core?style=flat-square&label=%E2%AD%90)
@@ -110,7 +110,7 @@ pie showData
 
 - [Foundry](https://github.com/foundry-rs/foundry) - A Rust-based Ethereum development toolkit including forge, cast, anvil and chisel, dual-licensed MIT or Apache-2.0. Deeper Ethereum tooling is listed in Awesome Craft Ethereum. ![Stars](https://img.shields.io/github/stars/foundry-rs/foundry?style=flat-square&label=%E2%AD%90)
 - [Hardhat](https://github.com/NomicFoundation/hardhat) - A JavaScript and TypeScript contract development environment. Confirm the licence of any plugin you use; the monorepo says to see each package licence file. ![Stars](https://img.shields.io/github/stars/NomicFoundation/hardhat?style=flat-square&label=%E2%AD%90)
-- [Solidity](https://github.com/ethereum/solidity) - The Solidity compiler, solc. This is a compiler, not a full framework. ![Stars](https://img.shields.io/github/stars/ethereum/solidity?style=flat-square&label=%E2%AD%90)
+- [Solidity](https://github.com/argotorg/solidity) - The Solidity compiler, solc. This is a compiler, not a full framework. ![Stars](https://img.shields.io/github/stars/argotorg/solidity?style=flat-square&label=%E2%AD%90)
 - [Vyper](https://github.com/vyperlang/vyper) - A Python-like contract language and compiler. ![Stars](https://img.shields.io/github/stars/vyperlang/vyper?style=flat-square&label=%E2%AD%90)
 
 ## Self-hostable infrastructure
